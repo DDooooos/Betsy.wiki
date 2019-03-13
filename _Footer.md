@@ -1,6 +1,7 @@
 # 搭建Telegram代理方法
 
 
+## 首先搭建好VM进入配置界面，然后进行一下操作
 
 ## 1： apt install curl   
 
