@@ -28,9 +28,9 @@ And here is a direct link for those who have the Telegram app installed: tg://pr
 ## 3：curl -fsSL get.docker.com -o get-docker.sh  
 
 ## 4：sh get-docker.sh  
-### 将加粗内容改为自己的数据，P为之前设置的端口
 
 ## 5：docker run -d -p **_993**_:443 -v proxy-config:/data -e SECRET=**_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_** -e TAG=_**yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy**_ telegrammessenger/proxy:latest
+### 将加粗内容改为自己的数据，P为之前设置的端口
 
 
 ### 最后，点击之前TG发来信息中的第二条链接，选择链接代理，Success！！
