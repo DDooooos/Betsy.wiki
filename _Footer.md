@@ -6,16 +6,18 @@
 
 2：head -c 16 /dev/urandom | xxd -ps   （复制粘贴，回车）
 
-##然后，进入Telegram 搜索 _MTProxy Admin Bot_  输入   /newproxy
+### 然后，进入Telegram 搜索 _MTProxy Admin Bot_  输入   /newproxy
 
 接着输入IP:port（port自己任意设置），例如： 35.183.16.142:33222
 
-然后回到VPS配置页面选中secret码输入。secret码形如：**99f7981a85a9db0d20991f7d4a8e2849**
+然后回到VPS配置页面选中secret码输入。
+secret码形如：**99f7981a85a9db0d20991f7d4a8e2849**
 之后Bot输出如下内容：
 Success!
 Your proxy has been successfully registered. You can now pass this proxy tag to the software you are using: **8fc0902cca330be06e239f2ca6671523**.
 Here is a link to your proxy server: https://t.me/proxy?server=35.184.16.142&port=33245&secret=99f7981a85a9db0d20991f7d4a8e2849
 And here is a direct link for those who have the Telegram app installed: tg://proxy?server=35.184.16.142&port=33245&secret=99f7981a85a9db0d20991f7d4a8e2849
+
 
 然后继续往下 
 
