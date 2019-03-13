@@ -10,7 +10,7 @@
 
 ### 接着输入IP:port（port自己任意设置），例如： 35.183.16.142:33222
 
-### ## 然后回到VPS配置页面选中secret码输入。
+### 然后回到VPS配置页面选中secret码输入。
 
 ### secret码形如：**99f7981a85a9db0d20991f7d4a8e2849**
 
@@ -31,4 +31,5 @@ And here is a direct link for those who have the Telegram app installed: tg://pr
 
 ## 5：docker run -d -p **_993**_:443 -v proxy-config:/data -e SECRET=**_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_** -e TAG=_**yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy**_ telegrammessenger/proxy:latest
 
-最后，点击之前TG发来信息中的第二条链接，选择链接代理，Success！！
+
+### 最后，点击之前TG发来信息中的第二条链接，选择链接代理，Success！！
