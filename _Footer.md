@@ -34,3 +34,7 @@ And here is a direct link for those who have the Telegram app installed: tg://pr
 
 
 ### 最后，点击之前TG发来信息中的第二条链接，选择链接代理，Success！！
+
+# 另：
+## 搭建好TG代理之后，如要重新搭建新的代理，只需重复步骤3——5，
+## secret与tag码仍用第一次的
