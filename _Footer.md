@@ -25,10 +25,10 @@ And here is a direct link for those who have the Telegram app installed: tg://pr
 
 ### 如果不需要tag(不需要推广TG频道）那step 1 这一步完后，跑3-5就可以
 
-## 3：curl -fsSL get.docker.com -o get-docker.sh  （复制粘贴，回车）
+## 3：curl -fsSL get.docker.com -o get-docker.sh  
 
-## 4：sh get-docker.sh  （复制粘贴，回车）
-将加粗内容改为自己的数据，P为之前设置的端口
+## 4：sh get-docker.sh  
+### 将加粗内容改为自己的数据，P为之前设置的端口
 
 ## 5：docker run -d -p **_993**_:443 -v proxy-config:/data -e SECRET=**_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_** -e TAG=_**yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy**_ telegrammessenger/proxy:latest
 
