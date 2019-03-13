@@ -18,7 +18,6 @@ Your proxy has been successfully registered. You can now pass this proxy tag to 
 Here is a link to your proxy server: https://t.me/proxy?server=35.184.16.142&port=33245&secret=99f7981a85a9db0d20991f7d4a8e2849
 And here is a direct link for those who have the Telegram app installed: tg://proxy?server=35.184.16.142&port=33245&secret=99f7981a85a9db0d20991f7d4a8e2849
 
-
 然后继续往下 
 
 如果不需要tag(不需要推广TG频道）那step 1 这一步完后，跑3-5就可以
@@ -27,4 +26,7 @@ And here is a direct link for those who have the Telegram app installed: tg://pr
 
 4：sh get-docker.sh  （复制粘贴，回车）
 将加粗内容改为自己的数据，P为之前设置的端口
+
 5：docker run -d -p **_993**_:443 -v proxy-config:/data -e SECRET=**_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_** -e TAG=_**yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy**_ telegrammessenger/proxy:latest
+
+最后，点击之前TG发来信息中的第二条链接，选择链接代理，Success！！
